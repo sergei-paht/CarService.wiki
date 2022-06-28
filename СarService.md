@@ -34,7 +34,7 @@
 ![image](https://user-images.githubusercontent.com/77566158/176268696-b4e99321-b588-4653-b731-6c40163e8f24.png)
 
 # Sequence diagram
-
+![image](https://user-images.githubusercontent.com/77566158/176291906-5f0353c6-0705-4cbb-8551-ac5987c176ee.png)
 
 # Test cases
 ## Test case of registration
