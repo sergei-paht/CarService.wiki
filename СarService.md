@@ -5,7 +5,7 @@
 * приложение должно предоставлять пользователю возможность быстрой отправки заявки.
 # Integration
 ## Java FX
-![image](https://user-images.githubusercontent.com/77566158/176252749-207f32c9-eb14-41cb-aa77-edfb4c1d95f2.png)
+![image](https://user-images.githubusercontent.com/77566158/176253976-88d88bc3-4a32-4ecf-9077-342d263747e1.png)
 Это платформа, предназначенная для создания приложений с насыщенным графическим интерфейсом.
 
 
