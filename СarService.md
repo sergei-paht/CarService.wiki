@@ -33,6 +33,20 @@
 # Component diagram
 ![image](https://user-images.githubusercontent.com/77566158/176268696-b4e99321-b588-4653-b731-6c40163e8f24.png)
 
+# Sequence diagram
+
+
+# Test cases
+## Test case of registration
+![image](https://user-images.githubusercontent.com/77566158/176277599-24fb77d3-cf87-4f82-ae7d-661c2c94e640.png)
+
+## Authorization test case
+![image](https://user-images.githubusercontent.com/77566158/176277981-20d525bd-fef2-42c5-bf98-0cd62d4f3486.png)
+
+## Test case of sending the client's application
+![image](https://user-images.githubusercontent.com/77566158/176278796-545292b0-b4ea-4f6f-8144-57d87dd1cc11.png)
+
+
 
 
 
