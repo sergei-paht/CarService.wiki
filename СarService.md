@@ -9,15 +9,19 @@
 
 Это платформа, предназначенная для создания приложений с насыщенным графическим интерфейсом.
 ## Scene Builder
-![image](https://user-images.githubusercontent.com/77566158/176254632-e7968978-47fb-40fa-b5ea-34f204c75e77.png)
+![png-clipart-javafx-scene-builder-fxml-jar-mobile-app (1)](https://user-images.githubusercontent.com/77566158/176256541-046dff25-f4f4-4f0e-ac43-9724cba5efaa.jpg)
+
 
 Инструмент для создания пользовательского интерфейса.
 
 ## MySQL
-![image](https://user-images.githubusercontent.com/77566158/176255468-8a7c5de0-b35b-48aa-9fac-7bf5543ce521.png)
+![image](https://user-images.githubusercontent.com/77566158/176257073-12e28140-a7c7-439f-a5ab-35b3e8d3ca8f.png)
+
 Система управления базами данных.
 
 ## MySQL Workbench
+![imgonline-com-ua-Resize-0PF78K2Z3Ppyf](https://user-images.githubusercontent.com/77566158/176258421-b1f1f506-18e5-491e-a192-71b141ee2f08.png)
 
+Инструмент для визуального проектирования баз данных, интегрирующий проектирование, моделирование, создание и эксплуатацию БД в единое бесшовное окружение для системы баз данных MySQL
 
 
