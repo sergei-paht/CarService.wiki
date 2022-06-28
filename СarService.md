@@ -24,4 +24,18 @@
 
 Инструмент для визуального проектирования баз данных, интегрирующий проектирование, моделирование, создание и эксплуатацию БД в единое бесшовное окружение для системы баз данных MySQL
 
+# Use case diagram
+![image](https://user-images.githubusercontent.com/77566158/176261105-eda0dd99-9978-4673-8564-6ceca2e261c5.png)
+
+# Class diagram
+![image](https://user-images.githubusercontent.com/77566158/176261508-928d9c97-7f51-48d9-83d7-420f5ac3b58e.png)
+
+# Component diagram
+![image](https://user-images.githubusercontent.com/77566158/176268696-b4e99321-b588-4653-b731-6c40163e8f24.png)
+
+
+
+
+
+
 
