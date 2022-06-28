@@ -6,8 +6,18 @@
 # Integration
 ## Java FX
 ![image](https://user-images.githubusercontent.com/77566158/176253976-88d88bc3-4a32-4ecf-9077-342d263747e1.png)
-Это платформа, предназначенная для создания приложений с насыщенным графическим интерфейсом.
 
+Это платформа, предназначенная для создания приложений с насыщенным графическим интерфейсом.
+## Scene Builder
+![image](https://user-images.githubusercontent.com/77566158/176254632-e7968978-47fb-40fa-b5ea-34f204c75e77.png)
+
+Инструмент для создания пользовательского интерфейса.
+
+## MySQL
+![image](https://user-images.githubusercontent.com/77566158/176255468-8a7c5de0-b35b-48aa-9fac-7bf5543ce521.png)
+Система управления базами данных.
+
+## MySQL Workbench
 
 
 
